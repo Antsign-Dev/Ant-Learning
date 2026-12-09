@@ -1,6 +1,6 @@
-# The Ant Times · แอพของมดงานการป้าย
+# Ant-Learning · มดงานการป้าย
 
-หน้ารวมแอพของบริษัท มดงานการป้าย เปิดลิงก์เดียวแล้วเห็นทุกแอพ
+ศูนย์เรียนรู้ของบริษัท มดงานการป้าย เปิดลิงก์เดียวแล้วเห็นทุกแอพ
 
 ## แอพในหน้านี้
 | แอพ | ลิงก์ |
@@ -12,10 +12,10 @@
 | อนันตรา · ดูงานลูกค้า (อยู่ในเมนู ☰) | https://antsign-dev.github.io/mdngan-sign-system-anan/ |
 
 ## เอาขึ้น GitHub Pages
-1. สร้าง repo ใหม่ใน `antsign-dev` เช่น `antsign-apps` (Public)
+1. สร้าง repo ใหม่ใน `antsign-dev` เช่น `ant-learning` (Public)
 2. อัปโหลดไฟล์ทั้งหมดในโฟลเดอร์นี้ (`index.html`, `favicon.png`, `apple-touch-icon.png`, `.nojekyll`, `README.md`)
 3. ไปที่ **Settings → Pages** → Source: `Deploy from a branch` → Branch: `main` / `(root)` → Save
-4. รอ 1–2 นาที แล้วเปิด `https://antsign-dev.github.io/antsign-apps/`
+4. รอ 1–2 นาที แล้วเปิด `https://antsign-dev.github.io/ant-learning/`
 
 > ถ้าตั้งชื่อ repo เป็น `antsign-dev.github.io` ลิงก์จะสั้นเป็น `https://antsign-dev.github.io/`
 
